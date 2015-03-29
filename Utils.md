@@ -1,0 +1,3 @@
+The Utils module contains a lot of utilities to make working with JS simpler and easier. Besides, there is a custom and fully integrated built-in easing system, which means you will no longer have to look for tweening libraries ever again! Just as easy as using Utils.Tween, and you are ready to tween any property of any object of your game! In fact, the whole animation system is built on top of this system.
+
+Also, there are a lot of nice math helpers in here. Check it out!
