@@ -10,7 +10,7 @@ Having so much freedom means that you can tackle your update and drawing in seve
 
 ### Pool
 
-An special type of entity, Pools are good for reusing game instances. Just, rely too much on them yet, since they are WIP. Kthx!
+An special type of entity, Pools are good for reusing game instances. Just please don't rely too much on them yet, since they are WIP. Kthx!
 
 ### State
 
