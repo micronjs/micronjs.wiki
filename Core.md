@@ -1,4 +1,4 @@
-The Core is the main bondage of the library and the thing that makes it all work. When you start it, it will use internally requestAnimFrame to tick itself and update all other submodules.
+The Core is the main "link" of the library and the thing that makes it all work. When you start it, it will use internally requestAnimFrame to tick itself and update all other submodules.
 
 The Core controls the state machine with the states for your game, loads assets for you, gives you helpers for accessing the local storage and is the main source for update and draw. It also has some helpers inside.
 
